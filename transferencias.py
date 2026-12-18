@@ -40,7 +40,7 @@ MAP_EMAILS_COMPRAS = {
 }
 EMAIL_COMPRAS_PADRAO = list(MAP_EMAILS_COMPRAS.values())
 
-EMAIL_TRANSPORTES  = ['bruna.nogueira@friorio.com.br', 'rubens.souza@friorio.com.br']
+EMAIL_TRANSPORTES  = ['bruna.nogueira@friorio.com.br']
 
 MAP_EMAILS_CDS = {
     '01 - Serra': ['ronaldo.pereira@friorio.com.br', 'thuane.rodrigues@friorio.com.br', 'planejamento@friorio.com.br'],       
